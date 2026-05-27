@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Círculo exterior -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.2"
+        android:pathData="M60,12 A48,48 0 1,1 59.99,12" />
+
+    <!-- Norte -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,16 L61.5,24 L60,22.5 L58.5,24 Z" />
+
+    <!-- Sur -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,104 L61.5,96 L60,97.5 L58.5,96 Z" />
+
+    <!-- Este -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M104,60 L96,58.5 L97.5,60 L96,61.5 Z" />
+
+    <!-- Oeste -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,60 L24,58.5 L22.5,60 L24,61.5 Z" />
+
+    <!-- Marcas intermedias -->
+    <path
+        android:fillColor="#70FFFFFF"
+        android:pathData="M60,20 L60.8,23 L60,22.2 L59.2,23 Z" />
+
+    <!-- Círculo interior -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#25FFFFFF"
+        android:strokeWidth="0.6"
+        android:pathData="M60,32 A28,28 0 1,1 59.99,32" />
+
+</vector>

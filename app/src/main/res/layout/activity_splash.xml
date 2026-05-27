@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo degradado animado -->
+    <View
+        android:id="@+id/bg_gradient"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/splash_gradient_background" />
+
+    <!-- Contenido central -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:gravity="center_horizontal"
+        android:orientation="vertical">
+
+        <!-- Brújula animada -->
+        <FrameLayout
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:layout_marginBottom="36dp">
+
+            <!-- Anillo exterior -->
+            <ImageView
+                android:id="@+id/compass_outer"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ic_compass_outer"
+                android:padding="6dp"
+                app:tint="@color/splash_accent" />
+
+            <!-- Aguja interior -->
+            <ImageView
+                android:id="@+id/compass_inner"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:layout_gravity="center"
+                android:src="@drawable/ic_compass_needle" />
+        </FrameLayout>
+
+        <!-- Nombre de la app -->
+        <TextView
+            android:id="@+id/app_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PURIQ"
+            android:textSize="44sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.18"
+            android:textColor="@color/splash_text_primary"
+            android:fontFamily="sans-serif-light" />
+
+        <!-- Línea decorativa -->
+        <View
+            android:id="@+id/decorative_line"
+            android:layout_width="72dp"
+            android:layout_height="1.5dp"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="14dp"
+            android:background="@drawable/line_gradient" />
+
+        <!-- Eslogan -->
+        <TextView
+            android:id="@+id/tagline"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tu guía, tu mundo, tu aventura"
+            android:textSize="13sp"
+            android:letterSpacing="0.1"
+            android:textColor="@color/splash_text_secondary"
+            android:fontFamily="sans-serif" />
+
+        <!-- Indicador de carga -->
+        <FrameLayout
+            android:id="@+id/loading_indicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="52dp">
+
+            <ProgressBar
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:indeterminate="true"
+                android:indeterminateTint="@color/splash_accent_light" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <!-- Versión abajo -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal|bottom"
+        android:layout_marginBottom="28dp"
+        android:text="v1.0"
+        android:textSize="10sp"
+        android:textColor="@color/splash_text_secondary"
+        android:alpha="0.4" />
+
+</FrameLayout>

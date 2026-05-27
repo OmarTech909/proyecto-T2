@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode (values-night se usa cuando MODE_NIGHT_YES) -->
+    <color name="bg_primary">#12122A</color>
+    <color name="bg_card">#1E1E2E</color>
+    <color name="divider">#2D3548</color>
+    <color name="chip_bg">#1E1E2E</color>
+    <color name="chip_bg_active">#1E3A5F</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#888888</color>
+</resources>

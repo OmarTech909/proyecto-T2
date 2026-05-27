@@ -1,0 +1,229 @@
+{
+  "lugares_turisticos": [
+    {
+      "id": "ollantaytambo",
+      "nombre": "Ollantaytambo",
+      "descripcion": "Fortaleza e importante centro ceremonial inca ubicado en el Valle Sagrado.",
+      "departamento": "Cusco",
+      "provincia": "Urubamba",
+      "categoria": "Arqueologico",
+      "imagen": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1",
+      "latitud": -13.2581,
+      "longitud": -72.2634
+    },
+    {
+      "id": "sacsayhuaman",
+      "nombre": "Sacsayhuamán",
+      "descripcion": "Fortaleza ceremonial inca famosa por sus enormes muros de piedra tallada.",
+      "departamento": "Cusco",
+      "provincia": "Cusco",
+      "categoria": "Arqueologico",
+      "imagen": "https://images.unsplash.com/photo-1587573089734-09cb69c0f2b4",
+      "latitud": -13.5078,
+      "longitud": -71.9822
+    },
+    {
+      "id": "montana_7_colores",
+      "nombre": "Montaña de 7 Colores (Vinicunca)",
+      "descripcion": "Espectacular formación montañosa teñida de varios tonos debido a sus minerales.",
+      "departamento": "Cusco",
+      "provincia": "Canchis",
+      "categoria": "Naturaleza",
+      "imagen": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1",
+      "latitud": -13.8643,
+      "longitud": -71.3028
+    },
+    {
+      "id": "plaza_armas",
+      "nombre": "Plaza de Armas del Cusco",
+      "descripcion": "Corazón histórico de la ciudad, rodeada de catedrales y arquitectura colonial.",
+      "departamento": "Cusco",
+      "provincia": "Cusco",
+      "categoria": "Historico",
+      "imagen": "https://images.unsplash.com/photo-1587595431973-160d0d94add1",
+      "latitud": -13.5167,
+      "longitud": -71.9788
+    },
+    {
+      "id": "machu_picchu",
+      "nombre": "Machu Picchu",
+      "descripcion": "Ciudadela inca declarada Patrimonio de la Humanidad, una de las 7 maravillas del mundo.",
+      "departamento": "Cusco",
+      "provincia": "Urubamba",
+      "categoria": "Arqueologico",
+      "imagen": "https://images.unsplash.com/photo-1587595431973-160d0d94add1",
+      "latitud": -13.1631,
+      "longitud": -72.5450
+    }
+  ],
+  "hoteles": [
+    {
+      "id": "hotel_marriott_cusco",
+      "nombre": "JW Marriott El Convento Cusco",
+      "descripcion": "Hotel de lujo construido en un antiguo convento colonial del siglo XVI.",
+      "departamento": "Cusco",
+      "direccion": "Calle Ruinas 432",
+      "telefono": "084-581200",
+      "imagen": "https://images.unsplash.com/photo-1566073771259-6a8506099945",
+      "categoria": "5 estrellas",
+      "latitud": -13.5152,
+      "longitud": -71.9768
+    },
+    {
+      "id": "hotel_monasterio",
+      "nombre": "Belmond Hotel Monasterio",
+      "descripcion": "Exmonasterio restaurado que ofrece alojamiento de gran nivel en el centro histórico.",
+      "departamento": "Cusco",
+      "direccion": "Calle Palacio 136",
+      "telefono": "084-604000",
+      "imagen": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4",
+      "categoria": "5 estrellas",
+      "latitud": -13.5147,
+      "longitud": -71.9772
+    },
+    {
+      "id": "hotel_tambo",
+      "nombre": "Tambo del Inka Resort",
+      "descripcion": "Resort de lujo en el Valle Sagrado con vistas espectaculares.",
+      "departamento": "Cusco",
+      "direccion": "Av. Ferrocarril s/n, Urubamba",
+      "telefono": "084-581000",
+      "imagen": "https://images.unsplash.com/photo-1549638441-b787d2e11f14",
+      "categoria": "5 estrellas",
+      "latitud": -13.3000,
+      "longitud": -72.1200
+    }
+  ],
+  "restaurantes": [
+    {
+      "id": "restaurante_chicha",
+      "nombre": "Chicha por Gastón Acurio",
+      "descripcion": "Restaurante de alta cocina que rinde homenaje a la gastronomía tradicional regional.",
+      "departamento": "Cusco",
+      "direccion": "Plaza Regocijo 261",
+      "telefono": "084-240541",
+      "tipo_comida": "Gourmet / Andina",
+      "imagen": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4",
+      "latitud": -13.5164,
+      "longitud": -71.9801
+    },
+    {
+      "id": "restaurante_morena",
+      "nombre": "Morena Peruvian Kitchen",
+      "descripcion": "Cocina peruana contemporánea con ingredientes locales y vistas increíbles.",
+      "departamento": "Cusco",
+      "direccion": "Calle Santa Catalina Ancha 366",
+      "telefono": "084-254398",
+      "tipo_comida": "Contemporánea / Peruana",
+      "imagen": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5",
+      "latitud": -13.5155,
+      "longitud": -71.9805
+    },
+    {
+      "id": "restaurante_pachapapa",
+      "nombre": "Pachapapa",
+      "descripcion": "Comida andina tradicional en un acogedor patio colonial en San Blas.",
+      "departamento": "Cusco",
+      "direccion": "Calle Carmen Bajo 130",
+      "telefono": "084-241318",
+      "tipo_comida": "Tradicional / Andina",
+      "imagen": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0",
+      "latitud": -13.5142,
+      "longitud": -71.9818
+    }
+  ],
+  "museos": [
+    {
+      "id": "museo_inka",
+      "nombre": "Museo Inka",
+      "descripcion": "Ubicado en la Casa del Almirante, exhibe artefactos de la cultura inca.",
+      "departamento": "Cusco",
+      "direccion": "Cuesta del Almirante 103",
+      "telefono": "084-237380",
+      "imagen": "https://images.unsplash.com/photo-1566127992631-137a642a90f4",
+      "horario": "Lun-Sáb 8:00-18:00",
+      "latitud": -13.5158,
+      "longitud": -71.9792
+    },
+    {
+      "id": "museo_precolombino",
+      "nombre": "Museo de Arte Precolombino",
+      "descripcion": "Arte precolombino en una casa colonial restaurada del siglo XVII.",
+      "departamento": "Cusco",
+      "direccion": "Plaza de las Nazarenas 231",
+      "telefono": "084-237380",
+      "imagen": "https://images.unsplash.com/photo-1590742911706-02f1d9d2e05a",
+      "horario": "Lun-Dom 9:00-17:00",
+      "latitud": -13.5160,
+      "longitud": -71.9798
+    }
+  ],
+  "guias_turisticos": [
+    {
+      "id": "guia_carlos",
+      "nombre": "Carlos Quispe",
+      "descripcion": "Guía oficial con 15 años de experiencia en Machu Picchu y Valle Sagrado.",
+      "biografia_corta": "Especialista en arqueología inca y rutas históricas del Cusco.",
+      "biografia": "Nací y crecí en las montañas del Cusco, lo que me dio una conexión profunda con nuestra historia. Llevo más de una década compartiendo los secretos de Machu Picchu y el Valle Sagrado con viajeros de todo el mundo. Mi objetivo es que cada tour sea una lección de historia viva.",
+      "email": "carlos.quispe@puriq.pe",
+      "telefono": "+51 984 123 456",
+      "ciudad": "Cusco, Perú",
+      "departamento": "Cusco",
+      "idiomas": ["Español", "Inglés", "Quechua"],
+      "especialidades": ["Arqueología", "Historia", "Cultura Viva"],
+      "experiencia_anos": 15,
+      "licencia": "G-0452-CUS",
+      "certificaciones": ["Guía Oficial de Turismo (Cenfotur)", "Primeros Auxilios en Montaña"],
+      "rating": 4.9,
+      "total_resenas": 42,
+      "imagen": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+      "latitud": -13.5167,
+      "longitud": -71.9788
+    },
+    {
+      "id": "guia_maria",
+      "nombre": "María Huamán",
+      "descripcion": "Especialista en turismo de aventura y rutas alternativas.",
+      "biografia_corta": "Amante del trekking y la fotografía de naturaleza en los Andes.",
+      "biografia": "Como guía de aventura, me especializo en llevar a los viajeros fuera de los caminos trillados. Desde la caminata Salkantay hasta Choquequirao, me aseguro de que la seguridad y la aventura vayan de la mano, capturando los mejores momentos en fotografías increíbles.",
+      "email": "maria.huaman@puriq.pe",
+      "telefono": "+51 912 345 678",
+      "ciudad": "Cusco, Perú",
+      "departamento": "Cusco",
+      "idiomas": ["Español", "Inglés", "Francés"],
+      "especialidades": ["Trekking", "Fotografía", "Aventura"],
+      "experiencia_anos": 8,
+      "licencia": "G-0891-CUS",
+      "certificaciones": ["Certificación WFR (Wilderness First Responder)", "Guía de Alta Montaña"],
+      "rating": 5.0,
+      "total_resenas": 28,
+      "imagen": "https://images.unsplash.com/photo-1494790108377-be9c29b29330",
+      "latitud": -13.5150,
+      "longitud": -71.9800
+    }
+  ],
+  "agencias_turisticas": [
+    {
+      "id": "agencia_inka",
+      "nombre": "Inka Travel Agency",
+      "descripcion": "Agencia especializada en rutas arqueológicas y trekking en Cusco.",
+      "departamento": "Cusco",
+      "direccion": "Av. El Sol 350",
+      "telefono": "084-225478",
+      "imagen": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800",
+      "latitud": -13.5165,
+      "longitud": -71.9810
+    },
+    {
+      "id": "agencia_andina",
+      "nombre": "Andean Experience",
+      "descripcion": "Tours personalizados por el Valle Sagrado y montañas de colores.",
+      "departamento": "Cusco",
+      "direccion": "Calle Triunfo 158",
+      "telefono": "084-236541",
+      "imagen": "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
+      "latitud": -13.5160,
+      "longitud": -71.9795
+    }
+  ]
+}

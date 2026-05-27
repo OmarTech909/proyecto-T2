@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ✅ TEMA PARA EL LAUNCHER: Solo elimina splash del sistema, fondo mínimo -->
+    <style name="Theme.Guimax.Launcher" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Fondo sólido para evitar parpadeo blanco -->
+        <item name="android:windowBackground">@color/splash_background</item>
+
+        <!-- ✅ ELIMINA EL SPLASH POR DEFECTO DEL SISTEMA -->
+        <item name="android:windowIsTranslucent">true</item>
+
+        <!-- Sin barra de título, pantalla completa -->
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- ✅ TEMA PARA LA SPLASHACTIVITY: Diseño profesional completo -->
+    <style name="Theme.Guimax.Splash" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_gradient_background</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- ❌ NO windowIsTranslucent aquí -->
+    </style>
+
+    <!-- Tema principal de tu app (DayNight para dark/light) -->
+    <style name="Theme.Guimax" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#1A237E</item>
+        <item name="colorPrimaryVariant">#0D47A1</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">#FF8F00</item>
+        <item name="colorSecondaryVariant">#E65100</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="android:statusBarColor">#0D47A1</item>
+    </style>
+
+    <!-- 🔥 NUEVO: Tema para OnboardingActivity (sin ActionBar) -->
+    <style name="Theme.Guimax.NoActionBar" parent="Theme.Guimax">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Estilo para TextInput de Login/Register -->
+    <style name="Widget.GuiMax.TextInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">#CBD5E1</item>
+        <item name="boxStrokeWidth">1.5dp</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="hintTextColor">#64748B</item>
+        <item name="android:textColorHint">#94A3B8</item>
+    </style>
+
+</resources>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Estilo para texto transparente (usado en CollapsingToolbar) -->
+    <style name="TransparentText">
+        <item name="android:textColor">@android:color/transparent</item>
+    </style>
+
+    <!-- Estilo para título colapsado -->
+    <style name="CollapsedTitleStyle">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Estilo para imagen circular (avatar) -->
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>

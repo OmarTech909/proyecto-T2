@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "701710387940",
+    "project_id": "prueba-3a785",
+    "storage_bucket": "prueba-3a785.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:701710387940:android:76b29a8e7f61a68b497af1",
+        "android_client_info": {
+          "package_name": "com.yourcompany.guimax"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "701710387940-ubhu1j0mtvkildvsavlr2e7sdvtjl4th.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yourcompany.guimax",
+            "certificate_hash": "4fd167dbf14d178269ca594e9a482216371f7a3f"
+          }
+        },
+        {
+          "client_id": "701710387940-4g7pduqapfmj9576g7lft7eh7tqavqi4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy9PnHYbmMJyTpUNjG-YO5j0RSZMMrWk8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "701710387940-4g7pduqapfmj9576g7lft7eh7tqavqi4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
